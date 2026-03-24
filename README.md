@@ -42,10 +42,13 @@ Beta (β): Measures Systematic Risk.
 
 Negative β: Moves opposite to the market (Hedge).
 
+[Uploading risk-return-analysis-coal-india-and-ntpc.pdf.pdf…]()
 
 
 
 <img width="710" height="354" alt="Screenshot 2026-03-24 at 7 30 01 AM" src="https://github.com/user-attachments/assets/9b5fbe52-3448-4346-a348-f19ef8a6b853" />
+
+
 
 
 
